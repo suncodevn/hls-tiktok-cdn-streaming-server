@@ -1,0 +1,30 @@
+# ==============================================================================
+# 🛡️ Commercial Source Code Protection (.gitignore)
+# ==============================================================================
+# This repository is configured as a public SHOWCASE repository.
+# ALL commercial backend, frontend, deployment, and credential files are IGNORED.
+# Only README.md and documentation are allowed to be tracked and pushed to GitHub.
+# ==============================================================================
+
+# 1. Ignore EVERYTHING in root directory
+/*
+
+# 2. Whitelist ONLY documentation and gitignore
+!/.gitignore
+!/README.md
+!/README_VI.md
+!/LICENSE
+!/docs/
+!/docs/**
+
+# 3. Explicit safety barriers for proprietary source folders
+/server/
+/client/
+/deploy/
+/node_modules/
+/*.zip
+/document.txt
+*.env*
+*.key
+*.pem
+cookies/
